@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Contact Sunsprout Labs for retail, distribution, collaboration, or general inquiries." />
+    <title>Contact | Sunsprout Labs</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Manrope:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="nav">
+      <div class="container nav-inner">
+        <a class="brand" href="index.html">
+          <img class="brand-logo" src="logo.jpg" alt="Sunsprout Lab logo" />
+          Sunsprout Labs
+        </a>
+        <div class="nav-links">
+          <a href="lab.html" data-page-link>Lab Story</a>
+          <a href="experiments.html" data-page-link>Experiments</a>
+          <a href="honey.html" data-page-link>Honey Butter</a>
+          <a href="future.html" data-page-link>R&amp;D Future</a>
+          <a href="contact.html" data-page-link>Contact</a>
+        </div>
+      </div>
+    </nav>
+
+    <section class="page-intro">
+      <div class="container">
+        <div class="badge"><span class="badge-dot"></span> Contact</div>
+        <h1>Serious connections only.</h1>
+        <p class="section-sub">We respond quickly to clear, purpose-driven requests.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact">
+        <div>
+          <h2 class="section-heading">Reach the lab</h2>
+          <p class="section-sub">Choose your purpose and tell us what you are building.</p>
+          <div class="timeline">
+            <div class="timeline-item reveal">
+              <h5>Email</h5>
+              <p>sunsproutfoods@gmail.com</p>
+            </div>
+            <div class="timeline-item reveal">
+              <h5>Phone</h5>
+              <p>8127893782 · 9161242224</p>
+            </div>
+            <div class="timeline-item reveal">
+              <h5>Location</h5>
+              <p>Lucknow, India</p>
+            </div>
+          </div>
+        </div>
+        <form class="form" action="https://formsubmit.co/sunsproutfoods@gmail.com" method="POST" aria-label="Purpose-based contact form">
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_subject" value="Sunsprout Labs Inquiry" />
+          <input type="hidden" name="_template" value="table" />
+          <div>
+            <label for="purpose">Purpose</label>
+            <select id="purpose" name="purpose">
+              <option>Retail</option>
+              <option>Distribution</option>
+              <option>Collaboration</option>
+              <option>General</option>
+            </select>
+          </div>
+          <div>
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" />
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="name@email.com" />
+          </div>
+          <div>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell us what you are building."></textarea>
+          </div>
+          <button class="button" type="submit">Send to the lab</button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">We keep it clean, collaborative, and honest.</div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
